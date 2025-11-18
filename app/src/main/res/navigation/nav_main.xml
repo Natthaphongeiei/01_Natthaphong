@@ -1,0 +1,48 @@
+<?xml version="1.0" encoding="utf-8"?>
+<navigation xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:id="@+id/nav_main"
+    app:startDestination="@id/HomeFragment">
+
+    <fragment
+        android:id="@+id/HomeFragment"
+        android:name="com.natthaphong.manupsc.fragments.HomeFragment"
+        android:label="หน้าหลัก"
+        tools:layout="@layout/fragment_home" />
+    <fragment
+        android:id="@+id/ProductFragment"
+        android:name="com.natthaphong.manupsc.fragments.ProductFragment"
+        android:label="สินค้า"
+        tools:layout="@layout/fragment_product" />
+    <fragment
+        android:id="@+id/AddProductFragment"
+        android:name="com.natthaphong.manupsc.fragments.AddProductFragment"
+        android:label="ลงประกาศ"
+        tools:layout="@layout/fragment_add_product" />
+    <fragment
+        android:id="@+id/NotificationFragment"
+        android:name="com.natthaphong.manupsc.fragments.NotifiticationFragment"
+        android:label="เเจ้งเตือน"
+        tools:layout="@layout/fragment_notifitication" />
+    <fragment
+        android:id="@+id/AboutFragment"
+        android:name="com.natthaphong.manupsc.fragments.AboutFragment"
+        android:label="ฉัน"
+        tools:layout="@layout/fragment_about" />
+    <fragment
+        android:id="@+id/AccountFragment"
+        android:name="com.natthaphong.manupsc.fragments.AccountFragment"
+        android:label="account"
+        tools:layout="@layout/fragment_account" />
+    <fragment
+        android:id="@+id/ServiceFragment"
+        android:name="com.natthaphong.manupsc.fragments.ServiceFragment"
+        android:label="service"
+        tools:layout="@layout/fragment_service" />
+    <fragment
+        android:id="@+id/SettingFragment"
+        android:name="com.natthaphong.manupsc.fragments.SettingFragment"
+        android:label="ตั้งค่า"
+        tools:layout="@layout/fragment_setting" />
+</navigation>
